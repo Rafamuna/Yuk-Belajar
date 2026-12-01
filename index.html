@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b5b">
+<title>Belajar Yuk | Matematika Kelas VII</title>
+<style>
+:root{--green:#176b5b;--green2:#e8f5f0;--ink:#18312d;--muted:#647873;--paper:#f5f8f6;--white:#fff;--line:#dce8e2;--orange:#f3a64a;--red:#b94141;--shadow:0 10px 30px #153d3010}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}button,input{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 16px;font-weight:700}.primary{background:var(--green);color:white}.secondary{background:var(--green2);color:var(--green)}.outline{background:white;border:1px solid var(--line);color:var(--ink)}.danger{background:#fff0ef;color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}
+header{background:linear-gradient(120deg,#12594d,#23816c);color:white;padding:22px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header h1{font-size:clamp(1.35rem,3vw,2rem);margin:0}header p{margin:3px 0 0;color:#d8f0e7}.brand{display:flex;gap:12px;align-items:center}.logo{width:46px;height:46px;border-radius:15px;background:#ffffff20;display:grid;place-items:center;font-size:25px}
+.shell{max-width:1120px;margin:25px auto;padding:0 18px}.welcome{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.welcome h2{margin:0 0 5px}.welcome p{margin:0;color:var(--muted)}.progress-pill{background:var(--green2);color:var(--green);padding:9px 14px;border-radius:99px;font-weight:800}
+.tabs{display:flex;gap:8px;overflow:auto;padding:16px 0}.tab{white-space:nowrap;background:white;border:1px solid var(--line);color:var(--muted)}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin-bottom:20px}.panel h2,.panel h3{margin-top:0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.topic{border:1px solid var(--line);border-radius:15px;padding:17px;background:#fff;display:flex;flex-direction:column;gap:8px}.topic .emoji{font-size:26px}.topic h3{margin:0}.topic p{margin:0;color:var(--muted);font-size:.94rem;flex:1}.topic button{align-self:flex-start}
+.lesson-layout{display:grid;grid-template-columns:245px 1fr;gap:18px}.lesson-menu{display:flex;flex-direction:column;gap:7px}.lesson-menu button{text-align:left;background:#f3f7f5;color:var(--ink)}.lesson-menu button.active{background:var(--green2);color:var(--green);outline:1px solid #b6d9cc}.lesson-content h2{margin-bottom:4px}.lesson-content h3{margin:22px 0 7px}.formula{background:#f1f7f4;border-left:4px solid var(--green);padding:12px 15px;border-radius:8px;margin:12px 0;font-weight:650}.example{background:#fff9ef;border:1px solid #f5e2c5;padding:15px;border-radius:12px;margin:12px 0}.step{margin:8px 0;padding-left:10px;border-left:3px solid #f1c27d}
+select{padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}.quiz-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.question{font-size:1.18rem;font-weight:750;margin:20px 0}.answers{display:grid;gap:10px}.answer{background:#f7faf8;border:1px solid var(--line);text-align:left;color:var(--ink);padding:13px 15px;border-radius:12px}.answer:hover{border-color:var(--green)}.answer.selected{border:2px solid var(--green);background:var(--green2)}.answer.correct{border:2px solid #248451;background:#e9f7ee}.answer.wrong{border:2px solid #c64d4d;background:#fff0ef}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}.bar{height:9px;background:#e8efeb;border-radius:99px;overflow:hidden;margin-top:12px}.bar span{display:block;height:100%;background:var(--green);width:0;transition:width .2s}.score{font-size:2.7rem;font-weight:850;color:var(--green);line-height:1.2}.review-item{padding:15px 0;border-bottom:1px solid var(--line)}.review-item:last-child{border:0}.tag{display:inline-block;border-radius:99px;padding:3px 9px;font-size:.8rem;font-weight:800}.tag.ok{background:#e6f5eb;color:#207444}.tag.no{background:#fff0ef;color:#a13b3b}.small{font-size:.9rem}.hidden{display:none!important}footer{text-align:center;color:var(--muted);padding:25px 10px;font-size:.88rem}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.lesson-layout{grid-template-columns:1fr}.lesson-menu{display:grid;grid-template-columns:repeat(2,1fr)}.panel{padding:17px}.shell{margin:16px auto}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.lesson-menu{grid-template-columns:1fr 1fr}.welcome{padding:17px}.quiz-actions button{flex:1}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">📚</div><div><h1>Belajar Yuk <span style="font-weight:400">| Matematika</span></h1><p>Belajar mandiri jadi lebih mudah · Kelas VII SMP/MTs</p></div></div><div>🌱 Belajar sedikit, paham banyak!</div></header>
+<main class="shell">
+<section class="welcome"><div><h2>Halo, Pejuang Matematika! 👋</h2><p>Pilih materi, pelajari contoh, lalu uji pemahamanmu.</p></div><div class="progress-pill" id="progressPill">0 sesi selesai</div></section>
+<nav class="tabs" aria-label="Navigasi utama">
+<button class="tab active" data-page="home">🏠 Beranda</button><button class="tab" data-page="materi">📖 Materi</button><button class="tab" data-page="latihan">✍️ Evaluasi</button><button class="tab" data-page="progres">📈 Progres</button>
+</nav>
+<section id="home" class="page">
+<div class="panel"><h2>Mulai dari mana hari ini?</h2><p class="muted">Materi disusun bertahap. Kamu bisa belajar sesuai kecepatanmu sendiri.</p><div class="grid" id="topicCards"></div></div>
+<div class="panel"><h2>Tips belajar efektif</h2><div class="grid"><div>🧠 <b>Pahami konsep</b><p class="muted small">Baca materi dan pahami arti setiap langkah.</p></div><div>✏️ <b>Kerjakan sendiri</b><p class="muted small">Coba jawab sebelum melihat pembahasan.</p></div><div>🔁 <b>Ulangi yang salah</b><p class="muted small">Kesalahan adalah petunjuk untuk belajar lagi.</p></div></div></div>
+</section>
+<section id="materi" class="page hidden"><div class="panel"><h2>📖 Ruang Materi</h2><p class="muted">Pilih bab di samping untuk membaca rangkuman, rumus, dan contoh soal bertahap.</p><div class="lesson-layout"><aside class="lesson-menu" id="lessonMenu"></aside><article class="lesson-content" id="lessonContent"></article></div></div></section>
+<section id="latihan" class="page hidden"><div class="panel" id="quizSetup"><h2>✍️ Evaluasi Matematika</h2><p class="muted">Soal dan pilihan jawaban diacak pada setiap sesi.</p><label for="questionCount"><b>Jumlah soal</b></label><br><select id="questionCount"><option value="10">10 soal</option><option value="20">20 soal</option><option value="30" selected>30 soal</option></select> <button class="primary" id="startQuiz">Mulai evaluasi →</button><p class="small muted">Bank soal berisi 30 soal dari seluruh bab kelas VII.</p></div>
+<div class="panel hidden" id="quizPanel"><div class="quiz-top"><b id="questionNumber">Soal 1 dari 10</b><span class="muted small" id="answeredCount">0 dijawab</span></div><div class="bar"><span id="quizBar"></span></div><div id="questionText" class="question"></div><div id="answerList" class="answers"></div><div class="quiz-actions"><button class="outline" id="quitQuiz">Akhiri sesi</button><button class="primary" id="nextQuestion" disabled>Soal berikutnya →</button></div></div>
+<div class="panel hidden" id="resultPanel"></div>
+</section>
+<section id="progres" class="page hidden"><div class="panel"><h2>📈 Progres Belajarmu</h2><p class="muted">Data tersimpan otomatis di perangkat/browser ini.</p><div id="progressDetails"></div><button class="danger" id="resetProgress">Hapus seluruh progres di perangkat ini</button></div></section>
+</main>
+<footer>Belajar Yuk · Matematika Kelas VII · Dibuat untuk belajar mandiri tanpa akun dan tanpa API.</footer>
+<script>
+const lessons=[
+{id:"bilangan",title:"Bilangan Bulat & Pecahan",emoji:"🔢",desc:"Operasi hitung, urutan bilangan, pecahan, dan desimal.",body:`
+<h2>1. Bilangan Bulat dan Pecahan</h2><p>Bilangan bulat terdiri atas bilangan negatif, nol, dan positif. Pada garis bilangan, semakin ke kanan nilainya semakin besar.</p>
+<h3>Operasi bilangan bulat</h3><ul><li>Penjumlahan tanda sama: jumlahkan nilainya, gunakan tanda yang sama.</li><li>Tanda berbeda: kurangkan nilai mutlaknya, gunakan tanda bilangan yang nilai mutlaknya lebih besar.</li><li>Perkalian/pembagian: tanda sama hasil positif; tanda berbeda hasil negatif.</li></ul>
+<div class="formula">a − b = a + (−b) &nbsp; | &nbsp; a × (−b) = −(a × b)</div>
+<h3>Pecahan</h3><p>Pecahan berbentuk a/b dengan b ≠ 0. Untuk menjumlahkan atau mengurangkan, samakan penyebut. Perkalian dilakukan dengan mengalikan pembilang dan penyebut. Pembagian pecahan berarti mengalikan dengan kebalikannya.</p>
+<div class="example"><b>Contoh: Hitung −8 + 13 − 6.</b><div class="step">Langkah 1: −8 + 13 = 5.</div><div class="step">Langkah 2: 5 − 6 = −1.</div><b>Jadi, hasilnya −1.</b></div>
+<div class="example"><b>Contoh: 2/3 + 1/4.</b><div class="step">Langkah 1: KPK dari 3 dan 4 adalah 12.</div><div class="step">Langkah 2: 2/3 = 8/12 dan 1/4 = 3/12.</div><div class="step">Langkah 3: 8/12 + 3/12 = 11/12.</div><b>Jadi, hasilnya 11/12.</b></div>`},
+{id:"aljabar",title:"Aljabar",emoji:"🧩",desc:"Variabel, koefisien, konstanta, suku sejenis, dan substitusi.",body:`
+<h2>2. Bentuk Aljabar</h2><p>Bentuk aljabar adalah kalimat matematika yang memuat huruf (variabel) untuk mewakili bilangan yang belum diketahui.</p>
+<div class="formula">3x + 5 → x adalah variabel, 3 koefisien, 5 konstanta.</div>
+<h3>Suku sejenis</h3><p>Suku sejenis memiliki variabel dan pangkat yang sama. Hanya suku sejenis yang dapat dijumlahkan atau dikurangkan langsung.</p>
+<div class="example"><b>Contoh: Sederhanakan 4x + 3 − 2x + 5.</b><div class="step">Langkah 1: Kelompokkan suku sejenis: (4x − 2x) + (3 + 5).</div><div class="step">Langkah 2: Hitung: 2x + 8.</div><b>Hasil: 2x + 8.</b></div>
+<h3>Substitusi</h3><p>Substitusi berarti mengganti variabel dengan nilai tertentu.</p><div class="example"><b>Contoh: Jika x = 3, tentukan 2x + 7.</b><div class="step">Langkah 1: Ganti x dengan 3: 2(3) + 7.</div><div class="step">Langkah 2: 6 + 7 = 13.</div><b>Hasil: 13.</b></div>`},
+{id:"persamaan",title:"Persamaan & Pertidaksamaan",emoji:"⚖️",desc:"Kalimat terbuka, persamaan linear satu variabel, dan pertidaksamaan.",body:`
+<h2>3. Persamaan dan Pertidaksamaan Linear</h2><p>Persamaan memiliki tanda sama dengan (=). Penyelesaian adalah nilai variabel yang membuat persamaan benar.</p>
+<div class="formula">Jika x + a = b, maka x = b − a.</div>
+<p>Operasi yang dilakukan pada satu ruas harus dilakukan juga pada ruas lainnya agar keseimbangan terjaga.</p>
+<div class="example"><b>Contoh: 3x + 4 = 19.</b><div class="step">Langkah 1: Kurangi kedua ruas dengan 4: 3x = 15.</div><div class="step">Langkah 2: Bagi kedua ruas dengan 3: x = 5.</div><b>Cek: 3(5) + 4 = 19, benar.</b></div>
+<h3>Pertidaksamaan</h3><p>Simbol: &lt; (kurang dari), &gt; (lebih dari), ≤ (kurang dari atau sama dengan), ≥ (lebih dari atau sama dengan). Jika kedua ruas dikali atau dibagi bilangan negatif, arah tanda pertidaksamaan dibalik.</p>
+<div class="example"><b>Contoh: x + 2 &gt; 7.</b><div class="step">Kurangi kedua ruas dengan 2: x &gt; 5.</div><b>Artinya, x lebih besar dari 5.</b></div>`},
+{id:"perbandingan",title:"Perbandingan & Aritmetika Sosial",emoji:"🛒",desc:"Rasio, skala, persentase, untung, rugi, dan diskon.",body:`
+<h2>4. Perbandingan dan Aritmetika Sosial</h2><p>Perbandingan menyatakan hubungan dua besaran. Rasio 2 : 3 berarti setiap 2 bagian besaran pertama berpasangan dengan 3 bagian besaran kedua.</p>
+<h3>Perbandingan senilai</h3><p>Jika satu besaran bertambah, besaran lain bertambah dengan perbandingan tetap. Contoh: semakin banyak barang, semakin besar harga total (harga satuan tetap).</p>
+<h3>Persentase</h3><div class="formula">Persentase = (bagian ÷ keseluruhan) × 100%</div>
+<div class="example"><b>Contoh: Harga tas Rp200.000 mendapat diskon 15%.</b><div class="step">Langkah 1: Diskon = 15% × Rp200.000 = Rp30.000.</div><div class="step">Langkah 2: Harga bayar = Rp200.000 − Rp30.000.</div><b>Jadi, harga setelah diskon Rp170.000.</b></div>
+<h3>Untung dan rugi</h3><div class="formula">Untung = harga jual − harga beli<br>Rugi = harga beli − harga jual</div>`},
+{id:"geometri",title:"Geometri: Garis, Sudut & Bangun Datar",emoji:"📐",desc:"Hubungan garis, jenis sudut, keliling, dan luas bangun datar.",body:`
+<h2>5. Geometri: Garis, Sudut, dan Bangun Datar</h2><p>Garis sejajar tidak pernah berpotongan. Garis berpotongan bertemu di satu titik. Garis tegak lurus berpotongan membentuk sudut 90°.</p>
+<h3>Jenis sudut</h3><ul><li>Sudut lancip: kurang dari 90°.</li><li>Sudut siku-siku: 90°.</li><li>Sudut tumpul: antara 90° dan 180°.</li><li>Sudut lurus: 180°.</li></ul>
+<div class="formula">Jumlah sudut pada satu garis lurus = 180°<br>Jumlah sudut satu putaran = 360°</div>
+<h3>Keliling dan luas</h3><div class="formula">Persegi: K = 4s, L = s²<br>Persegi panjang: K = 2(p + l), L = p × l<br>Segitiga: L = ½ × alas × tinggi<br>Jajar genjang: L = alas × tinggi</div>
+<div class="example"><b>Contoh: Persegi panjang panjang 8 cm dan lebar 5 cm.</b><div class="step">Keliling = 2(8 + 5) = 26 cm.</div><div class="step">Luas = 8 × 5 = 40 cm².</div></div>`},
+{id:"data",title:"Data & Penyajian Data",emoji:"📊",desc:"Membaca tabel/diagram, mean, median, dan modus.",body:`
+<h2>6. Data dan Penyajiannya</h2><p>Data adalah kumpulan informasi atau hasil pengamatan. Data dapat disajikan dalam tabel, diagram batang, diagram garis, atau diagram lingkaran.</p>
+<h3>Ukuran pemusatan data</h3><ul><li><b>Mean (rata-rata):</b> jumlah seluruh data dibagi banyak data.</li><li><b>Median:</b> nilai tengah setelah data diurutkan.</li><li><b>Modus:</b> nilai yang paling sering muncul.</li></ul>
+<div class="formula">Mean = jumlah seluruh nilai ÷ banyak data</div>
+<div class="example"><b>Contoh: Data 4, 6, 6, 8, 11.</b><div class="step">Mean = (4 + 6 + 6 + 8 + 11) ÷ 5 = 35 ÷ 5 = 7.</div><div class="step">Median = nilai tengah = 6.</div><div class="step">Modus = nilai paling sering muncul = 6.</div></div>
+<h3>Membaca diagram</h3><p>Perhatikan judul, label, satuan, dan skala. Untuk membandingkan kategori, cari batang tertinggi/terendah. Untuk melihat perubahan, amati arah garis pada diagram garis.</p>`}
+];
+const questions=[
+["bilangan","Hasil dari −7 + 12 adalah …",["−19","−5","5","19"],2,"Bilangan berbeda tanda: 12 − 7 = 5. Karena 12 memiliki nilai mutlak lebih besar dan bertanda positif, hasilnya 5."],
+["bilangan","Hasil dari 6 − 14 adalah …",["8","−8","−20","20"],1,"6 − 14 = 6 + (−14). Kurangkan 14 − 6 = 8 dan gunakan tanda bilangan bernilai mutlak lebih besar, yaitu negatif. Hasilnya −8."],
+["bilangan","Hasil dari (−4) × 7 adalah …",["28","−28","−11","11"],1,"Tanda negatif dikali positif menghasilkan negatif. 4 × 7 = 28, jadi hasilnya −28."],
+["bilangan","Hasil dari 2/5 + 1/5 adalah …",["3/10","2/5","3/5","1/5"],2,"Penyebut sama, jumlahkan pembilang: (2 + 1)/5 = 3/5."],
+["bilangan","Bentuk desimal dari 3/4 adalah …",["0,25","0,5","0,75","1,25"],2,"Bagi pembilang dengan penyebut: 3 ÷ 4 = 0,75."],
+["aljabar","Pada bentuk 5x + 8, koefisien x adalah …",["5","8","x","13"],0,"Koefisien adalah bilangan yang mengalikan variabel. Pada 5x + 8, koefisien x adalah 5."],
+["aljabar","Suku yang sejenis dengan 3a adalah …",["3b","a²","−7a","7"],2,"Suku sejenis memiliki variabel dan pangkat sama. −7a memiliki variabel a berpangkat satu."],
+["aljabar","Sederhanakan 4x + 2x − 3.",["6x − 3","6x + 3","2x − 3","6x − 6"],0,"Gabungkan suku sejenis: 4x + 2x = 6x. Konstanta −3 tetap. Hasilnya 6x − 3."],
+["aljabar","Jika x = 4, nilai 3x + 2 adalah …",["10","12","14","16"],2,"Substitusi x = 4: 3(4) + 2 = 12 + 2 = 14."],
+["aljabar","Bentuk aljabar dari 'dua kali bilangan n dikurangi 5' adalah …",["2(n − 5)","2n − 5","n − 10","5 − 2n"],1,"Dua kali bilangan n adalah 2n, kemudian dikurangi 5 menjadi 2n − 5."],
+["persamaan","Penyelesaian x + 9 = 15 adalah …",["x = 24","x = 9","x = 6","x = −6"],2,"Kurangi kedua ruas dengan 9: x = 15 − 9 = 6."],
+["persamaan","Nilai x dari 4x = 28 adalah …",["6","7","8","9"],1,"Bagi kedua ruas dengan 4: x = 28 ÷ 4 = 7."],
+["persamaan","Penyelesaian 2x + 3 = 13 adalah …",["4","5","6","8"],1,"Kurangi 3: 2x = 10. Bagi 2: x = 5."],
+["persamaan","Kalimat 'suatu bilangan paling sedikit 8' dapat ditulis …",["x < 8","x > 8","x ≤ 8","x ≥ 8"],3,"Paling sedikit 8 berarti 8 atau lebih, sehingga x ≥ 8."],
+["persamaan","Jika 3x − 6 = 0, nilai x adalah …",["−2","0","2","6"],2,"Tambah 6 pada kedua ruas: 3x = 6. Bagi 3, diperoleh x = 2."],
+["perbandingan","Perbandingan 6 : 9 dalam bentuk paling sederhana adalah …",["1 : 3","2 : 3","3 : 2","6 : 3"],1,"FPB dari 6 dan 9 adalah 3. Bagi kedua bilangan dengan 3: 2 : 3."],
+["perbandingan","Jika 2 buku berharga Rp10.000, harga 5 buku adalah … (harga satuan tetap)",["Rp15.000","Rp20.000","Rp25.000","Rp30.000"],2,"Harga satu buku = 10.000 ÷ 2 = 5.000. Harga 5 buku = 5 × 5.000 = Rp25.000."],
+["perbandingan","25% dari 80 adalah …",["15","20","25","30"],1,"25% = 25/100 = 1/4. Maka 1/4 × 80 = 20."],
+["perbandingan","Harga beli Rp40.000 dan harga jual Rp48.000. Keuntungan adalah …",["Rp6.000","Rp8.000","Rp10.000","Rp12.000"],1,"Untung = harga jual − harga beli = 48.000 − 40.000 = Rp8.000."],
+["perbandingan","Skala 1 : 100.000 berarti 1 cm pada peta mewakili …",["100 m","500 m","1 km","10 km"],2,"100.000 cm = 1.000 m = 1 km. Jadi 1 cm pada peta mewakili 1 km sebenarnya."],
+["geometri","Sudut yang besarnya 90° disebut sudut …",["Lancip","Siku-siku","Tumpul","Lurus"],1,"Sudut siku-siku tepat 90°."],
+["geometri","Besar sudut lurus adalah …",["90°","120°","180°","360°"],2,"Sudut lurus membentuk satu garis lurus dan besarnya 180°."],
+["geometri","Keliling persegi dengan sisi 7 cm adalah …",["14 cm","21 cm","28 cm","49 cm"],2,"Keliling persegi = 4 × sisi = 4 × 7 = 28 cm."],
+["geometri","Luas persegi panjang dengan panjang 9 cm dan lebar 4 cm adalah …",["13 cm²","26 cm²","36 cm²","40 cm²"],2,"Luas = panjang × lebar = 9 × 4 = 36 cm²."],
+["geometri","Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah …",["16 cm²","30 cm²","60 cm²","120 cm²"],1,"Luas segitiga = 1/2 × alas × tinggi = 1/2 × 10 × 6 = 30 cm²."],
+["data","Rata-rata dari 4, 6, dan 8 adalah …",["5","6","7","8"],1,"Mean = (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6."],
+["data","Median dari 3, 7, 5, 9, 6 adalah …",["5","6","7","9"],1,"Urutkan data: 3, 5, 6, 7, 9. Nilai tengah adalah 6."],
+["data","Modus dari 2, 3, 3, 4, 5 adalah …",["2","3","4","5"],1,"Angka 3 muncul dua kali, paling sering dibanding angka lain. Modusnya 3."],
+["data","Jumlah seluruh data 5, 7, 8, dan 4 adalah …",["20","22","24","26"],0,"Jumlahkan semua nilai: 5 + 7 + 8 + 4 = 24."],
+["data","Diagram yang tepat untuk menunjukkan perubahan suhu setiap jam adalah …",["Diagram garis","Diagram lingkaran","Piktogram saja","Denah"],0,"Diagram garis cocok untuk menunjukkan perubahan atau tren data dari waktu ke waktu."]
+];
+const $=id=>document.getElementById(id);
+let activeLesson=0,quiz=[],qIndex=0,answers=[],wrongOnly=false,sessionCount=0;
+let saved=JSON.parse(localStorage.getItem("belajarYukProgress")||'{"sessions":0,"best":0,"last":null,"attempted":0,"correct":0}');
+function save(){localStorage.setItem("belajarYukProgress",JSON.stringify(saved));updateProgressPill()}
+function updateProgressPill(){$("progressPill").textContent=saved.sessions+" sesi selesai"}
+function shuffle(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function go(page){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("hidden",p.id!==page));document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.page===page));if(page==="progres")renderProgress();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+function renderTopics(){$("topicCards").innerHTML=lessons.map((l,i)=>`<div class="topic"><div class="emoji">${l.emoji}</div><h3>${l.title}</h3><p>${l.desc}</p><button class="secondary" onclick="openLesson(${i})">Pelajari →</button></div>`).join("")}
+function renderLessonMenu(){$("lessonMenu").innerHTML=lessons.map((l,i)=>`<button class="${i===activeLesson?'active':''}" onclick="openLesson(${i})">${l.emoji} ${l.title}</button>`).join("")}
+function openLesson(i){activeLesson=i;renderLessonMenu();$("lessonContent").innerHTML=lessons[i].body;go("materi")}
+function startQuiz(count,onlyWrong=false){wrongOnly=onlyWrong;let pool=onlyWrong?quiz.filter((q,i)=>answers[i]!==q.correct):shuffle(questions).slice(0,count).map(q=>({data:q}));if(onlyWrong)pool=shuffle(pool).map(q=>({data:q.data}));else pool=pool.map(q=>({data:q.data}));quiz=pool.map(item=>{let q=item.data;let opts=q[2].map((v,i)=>({v,correct:i===q[3]}));return {...q,opts:shuffle(opts)}});qIndex=0;answers=Array(quiz.length).fill(null);$("quizSetup").classList.add("hidden");$("resultPanel").classList.add("hidden");$("quizPanel").classList.remove("hidden");renderQuestion()}
+function renderQuestion(){let q=quiz[qIndex];$("questionNumber").textContent=`Soal ${qIndex+1} dari ${quiz.length}`;$("answeredCount").textContent=`${answers.filter(a=>a!==null).length} dijawab`;$("quizBar").style.width=`${qIndex/quiz.length*100}%`;$("questionText").textContent=q[1];$("answerList").innerHTML=q.opts.map((o,i)=>`<button class="answer ${answers[qIndex]===i?'selected':''}" onclick="chooseAnswer(${i})">${String.fromCharCode(65+i)}. ${o.v}</button>`).join("");$("nextQuestion").disabled=answers[qIndex]===null;$("nextQuestion").textContent=qIndex===quiz.length-1?"Selesaikan evaluasi ✓":"Soal berikutnya →"}
+function chooseAnswer(i){answers[qIndex]=i;renderQuestion()}
+$("startQuiz").onclick=()=>startQuiz(+$("questionCount").value);
+$("nextQuestion").onclick=()=>{if(answers[qIndex]===null)return;if(qIndex<quiz.length-1){qIndex++;renderQuestion()}else finishQuiz()};
+$("quitQuiz").onclick=()=>{if(confirm("Akhiri sesi sekarang? Jawaban yang belum selesai tidak dihitung.")){resetQuizView()}};
+function resetQuizView(){$("quizPanel").classList.add("hidden");$("resultPanel").classList.add("hidden");$("quizSetup").classList.remove("hidden")}
+function finishQuiz(){let correct=0;quiz.forEach((q,i)=>{if(q.opts[answers[i]]?.correct)correct++});let score=Math.round(correct/quiz.length*100);saved.sessions++;saved.best=Math.max(saved.best,score);saved.last=score;saved.attempted+=quiz.length;saved.correct+=correct;save();$("quizPanel").classList.add("hidden");$("resultPanel").classList.remove("hidden");$("resultPanel").innerHTML=`<h2>🎉 Evaluasi selesai!</h2><div class="score">${score}</div><b>Nilai kamu</b><p>Kamu menjawab benar <b>${correct} dari ${quiz.length}</b> soal.</p><div class="bar"><span style="width:${score}%"></span></div><h3>Hasil dan pembahasan</h3><div id="reviewList">${quiz.map((q,i)=>{let ok=q.opts[answers[i]]?.correct;return `<div class="review-item"><span class="tag ${ok?'ok':'no'}">${ok?'Benar':'Perlu dipelajari'}</span><p><b>${i+1}. ${q[1]}</b></p><p class="small">Jawaban kamu: <b>${answers[i]===null?'Tidak dijawab':q.opts[answers[i]].v}</b><br>Jawaban benar: <b>${q[2][q[3]]}</b></p><p class="small"><b>Pembahasan:</b> ${q[4]}</p></div>`}).join("")}</div><div class="quiz-actions"><button class="outline" onclick="resetQuizView()">Kembali</button><button class="secondary" onclick="retryWrong()">🔁 Ulangi soal yang salah</button><button class="primary" onclick="startQuiz(+$('questionCount').value)">Coba sesi baru</button></div>`;window.scrollTo({top:0,behavior:"smooth"})}
+function retryWrong(){let wrong=quiz.filter((q,i)=>!q.opts[answers[i]]?.correct);if(!wrong.length){alert("Hebat! Semua jawaban benar. Tidak ada soal yang perlu diulang.");return}let oldQ=quiz,oldA=answers;quiz=wrong;answers=wrong.map(()=>null);startWrongFromCurrent()}
+function startWrongFromCurrent(){wrongOnly=true;let pool=quiz;quiz=pool.map(q=>{let opts=q[2].map((v,i)=>({v,correct:i===q[3]}));return {...q,opts:shuffle(opts)}});qIndex=0;answers=Array(quiz.length).fill(null);$("resultPanel").classList.add("hidden");$("quizPanel").classList.remove("hidden");renderQuestion()}
+function renderProgress(){$("progressDetails").innerHTML=`<div class="grid"><div class="topic"><span class="muted">Sesi selesai</span><div class="score">${saved.sessions}</div></div><div class="topic"><span class="muted">Nilai terbaik</span><div class="score">${saved.best}</div></div><div class="topic"><span class="muted">Nilai terakhir</span><div class="score">${saved.last===null?'—':saved.last}</div></div></div><p>Soal dijawab: <b>${saved.attempted}</b> · Jawaban benar: <b>${saved.correct}</b>${saved.attempted?` · Akurasi: <b>${Math.round(saved.correct/saved.attempted*100)}%</b>`:""}</p><p class="small muted">Progres disimpan di penyimpanan lokal browser pada perangkat ini. Data tidak otomatis berpindah ke perangkat lain.</p>`}
+$("resetProgress").onclick=()=>{if(confirm("Yakin ingin menghapus seluruh progres belajar?")){saved={sessions:0,best:0,last:null,attempted:0,correct:0};save();renderProgress()}};
+renderTopics();renderLessonMenu();openLesson(0);updateProgressPill();
+</script>
+</body></html>
